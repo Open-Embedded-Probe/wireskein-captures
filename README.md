@@ -19,8 +19,9 @@ Captures are taken here: each directory's `tools/` takes them (`capture.py`), ch
 | `x035-rvswd-2026-11-21/` | OEP probes' RVSWD attaches taken by an OEP ESP32-P4 at 80 MS/s (no target on the lines): the ESP32-P4's own and a CH32X035's; with no answer, only the search's slow speed |
 | `wire-linke-p4-2026-09-25/` | A WCH-LinkE's RVSWD / SWIO to a CH32L103, V203 and V003, taken by an OEP ESP32-P4 at 50 to 160 MS/s: ch32rv's 12 operations per target and more. Truth: ch32rv's USB record and what it read or wrote. From wch-protocols (its README says how) |
 | `v103-linke-long-2026-11-06/` | A WCH-LinkE's long-form RVSWD to a CH32V103 at its three speeds, taken by an OEP ESP32-P4X at 20 / 80 MS/s, with ch32rv's output; an OEP probe's short-form attach the V103 does not answer, and a V208 that does. From wch-protocols |
+| `linke-speed-codes-2026-09-25/` | A WCH-LinkE's SWCLK at each of its speed settings, to a CH32L103 / V203, taken by an OEP ESP32-P4 at 50 MS/s. From wch-protocols |
 
-Each run (but in the two from wch-protocols, which keep their own layout) is wireskein-run/1 (`run.json`, `c0001.wireskein`) with `take.json` (how it was taken), `truth.json`
+Each run (but in the three from wch-protocols, which keep their own layout) is wireskein-run/1 (`run.json`, `c0001.wireskein`) with `take.json` (how it was taken), `truth.json`
 (the truth), `reading.json` (WireSkein's reading at the time: not truth), and the debugger's own files.
 
 MIT License (see `LICENSE`).

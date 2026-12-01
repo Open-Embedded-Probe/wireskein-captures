@@ -19,8 +19,9 @@ WireSkein の外から取った正解（デバッガやファームウェア自�
 | `x035-rvswd-2026-11-21/` | OEP のプローブの RVSWD の attach を、OEP の ESP32-P4 で 80 MS/s で（相手の石なし）。ESP32-P4 自身と CH32X035 の波形。相手が返事をしないので、探しの遅い速さだけ |
 | `wire-linke-p4-2026-09-25/` | WCH-LinkE → CH32L103 / V203 / V003 の RVSWD・SWIO を、OEP の ESP32-P4 で 50〜160 MS/s で。ch32rv の 12 の操作を対象ごとに、ほか。正解は ch32rv の USB の記録と、読み書きした中身。wch-protocols から移したもの（その README に取り方） |
 | `v103-linke-long-2026-11-06/` | WCH-LinkE → CH32V103 の長い形式の RVSWD を LinkE の速さ 3 段で、OEP の ESP32-P4X で 20 / 80 MS/s で。ch32rv の出力付き。V103 が答えない OEP のプローブの短い形式の attach と、答える V208。wch-protocols から移したもの |
+| `linke-speed-codes-2026-09-25/` | WCH-LinkE の速さの設定ごとの SWCLK を、L103 / V203 で OEP の ESP32-P4 で 50 MS/s で。wch-protocols から移したもの |
 
-各 run は（wch-protocols から移した 2 つは元の形のまま）wireskein-run/1（`run.json`、`c0001.wireskein`）に、`take.json`（取り方）、`truth.json`（正解）、
+各 run は（wch-protocols から移した 3 つは元の形のまま）wireskein-run/1（`run.json`、`c0001.wireskein`）に、`take.json`（取り方）、`truth.json`（正解）、
 `reading.json`（その時の WireSkein の読み。正解ではない）、デバッガ自身のファイルを添えたものです。
 
 MIT License（`LICENSE`）。
