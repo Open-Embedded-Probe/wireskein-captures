@@ -22,4 +22,4 @@ WireSkein の外から取った正解（デバッガやファームウェア自�
 各 run は（wch-protocols から移した 3 つは元の形のまま）wireskein-run/1（`run.json`、`c0001.wireskein`）に、`take.json`（取り方）、`truth.json`（正解）、
 `reading.json`（その時の WireSkein の読み。正解ではない）、デバッガ自身のファイルを添えたものです。
 
-MIT License（`LICENSE`）。
+MIT License（`LICENSE`）。wch-protocols から移した 3 つのフォルダは、元のもの（MIT、CH32 RISC-V User Group）をそれぞれの `LICENSE` に持つ。

@@ -22,4 +22,4 @@ Captures are taken here: each directory's `tools/` takes them (`capture.py`), ch
 Each run (but in the three from wch-protocols, which keep their own layout) is wireskein-run/1 (`run.json`, `c0001.wireskein`) with `take.json` (how it was taken), `truth.json`
 (the truth), `reading.json` (WireSkein's reading at the time: not truth), and the debugger's own files.
 
-MIT License (see `LICENSE`).
+MIT License (see `LICENSE`). The three directories from wch-protocols keep theirs (MIT, CH32 RISC-V User Group) in their own `LICENSE`.
